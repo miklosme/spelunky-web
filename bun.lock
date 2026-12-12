@@ -5,14 +5,56 @@
     "": {
       "name": "spelunky-web",
       "devDependencies": {
+        "@cactusquid/pack": "workspace:*",
         "@types/bun": "latest",
-      },
-      "peerDependencies": {
         "typescript": "^7",
+      },
+    },
+    "apps/spelunky": {
+      "name": "@spelunky/game",
+      "dependencies": {
+        "@cactusquid/web": "workspace:*",
+      },
+      "devDependencies": {
+        "@cactusquid/gml": "workspace:*",
+        "@cactusquid/pack": "workspace:*",
+        "@cactusquid/runner": "workspace:*",
+      },
+    },
+    "packages/gml": {
+      "name": "@cactusquid/gml",
+    },
+    "packages/pack": {
+      "name": "@cactusquid/pack",
+      "dependencies": {
+        "@cactusquid/gml": "workspace:*",
+        "@cactusquid/runner": "workspace:*",
+      },
+    },
+    "packages/runner": {
+      "name": "@cactusquid/runner",
+      "dependencies": {
+        "@cactusquid/gml": "workspace:*",
+      },
+    },
+    "packages/web": {
+      "name": "@cactusquid/web",
+      "dependencies": {
+        "@cactusquid/runner": "workspace:*",
       },
     },
   },
   "packages": {
+    "@cactusquid/gml": ["@cactusquid/gml@workspace:packages/gml"],
+
+    "@cactusquid/pack": ["@cactusquid/pack@workspace:packages/pack"],
+
+    "@cactusquid/runner": ["@cactusquid/runner@workspace:packages/runner"],
+
+    "@cactusquid/web": ["@cactusquid/web@workspace:packages/web"],
+
+    "@spelunky/game": ["@spelunky/game@workspace:apps/spelunky"],
+
     "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
     "@types/node": ["@types/node@26.6.12", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg=="],

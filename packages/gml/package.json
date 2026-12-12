@@ -1,0 +1,6 @@
+{
+  "name": "@cactusquid/gml",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts"
+}

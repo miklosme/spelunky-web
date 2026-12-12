@@ -1,0 +1,10 @@
+{
+  "name": "@cactusquid/runner",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@cactusquid/gml": "workspace:*"
+  }
+}

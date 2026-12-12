@@ -1,0 +1,13 @@
+{
+  "name": "@spelunky/game",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cactusquid/web": "workspace:*"
+  },
+  "devDependencies": {
+    "@cactusquid/gml": "workspace:*",
+    "@cactusquid/runner": "workspace:*",
+    "@cactusquid/pack": "workspace:*"
+  }
+}

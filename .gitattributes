@@ -1,0 +1,5 @@
+*.gmk binary
+COPYING.txt -text
+source/readme.txt -text
+*.ogg binary
+*.wav binary

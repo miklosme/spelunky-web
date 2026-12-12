@@ -1,15 +1,17 @@
 {
   "name": "spelunky-web",
-  "module": "index.ts",
   "type": "module",
   "private": true,
+  "workspaces": ["apps/*", "packages/*"],
   "scripts": {
-    "typecheck": "bun check"
+    "build": "bun scripts/build.ts",
+    "dev": "bun run build && bun scripts/dev.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
+    "@cactusquid/pack": "workspace:*",
+    "@types/bun": "latest",
     "typescript": "^7"
   }
 }
